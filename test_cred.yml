@@ -3,7 +3,7 @@
   hosts: all
   gather_facts: false
 
-    tasks:
+  tasks:
     - name: Find all job templates using credential ID 41
       ansible.builtin.uri:
         url: "https://aeladawy-aap24-controller.example.com/api/v2/job_templates/?credentials__id=41&page_size=200"
