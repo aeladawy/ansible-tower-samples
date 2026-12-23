@@ -4,9 +4,9 @@
   gather_facts: false
 
   tasks:
-    - name: Find all job templates using credential ID 41
+    - name: Find all job templates using credential name custom cred
       ansible.builtin.uri:
-        url: "https://aeladawy-aap24-controller.example.com/api/v2/job_templates/?credentials__id=41&page_size=200"
+        url: "https://aeladawy-aap24-controller.example.com/api/v2/job_templates/?credentials__name=custom%20cred&page_size=200"
         method: GET
         user: "{{ username }}"
         password: "{{ password }}"
