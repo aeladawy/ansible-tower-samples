@@ -14,3 +14,7 @@
         validate_certs: false
         return_content: true
       register: jt_query
+
+    - name: Show job templates that will be updated
+      ansible.builtin.debug:
+        msg: "Updating {{ jt_query.json.results }}"
