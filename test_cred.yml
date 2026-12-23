@@ -17,4 +17,4 @@
 
     - name: Show job templates that will be updated
       ansible.builtin.debug:
-        msg: "Updating {{ jt_query }}"
+        msg: "Updating {{ jt_query.json.results | map(attribute='name') | list }}"
